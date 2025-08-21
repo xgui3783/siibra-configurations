@@ -1,0 +1,2415 @@
+{
+	"@type": "siibra/atlases/parcellationscheme/v0.1",
+	"attributes": [
+		{
+			"@type": "siibra/attr/desc/id/v0.1",
+			"value": "minds/core/parcellationatlas/v1.0.0/94c1125b-b87e-45e4-901c-00daee7f2579-bb"
+		},
+		{
+			"@type": "siibra/attr/desc/name/v0.1",
+			"value": "Julich-Brain Cytoarchitectonic Atlas (BigBrain)",
+			"shortform": "Julich-Brain BigBrain"
+		},
+		{
+			"@type": "siibra/attr/desc/modality/v0.1",
+			"value": "cytoarchitecture"
+		},
+		{
+			"@type": "siibra/attr/desc/speciesspec/v0.1",
+			"value": "homo sapiens"
+		},
+		{
+			"@type": "siibra/attr/desc/version/v0.1",
+			"value": "BigBrain"
+		},
+		{
+			"@type": "siibra/attr/desc/ebrains/v0.1",
+			"ids": {
+				"openminds/Species": "97c070c6-8e1f-4ee8-9d28-18c7945921dd",
+				"openminds/Dataset": "5a16d948-8d1c-400c-b797-8a7ad29944b2",
+				"openminds/BrainAtlasVersion": [
+					"7bcfb9b4-597e-4b6d-bfc0-937e0035155b",
+					"215d2ad0-0560-41af-9186-016d17917a6b",
+					"ff49f918-4015-4e42-b5ff-168a77cf3e7a",
+					"56e7326f-b9cf-4a51-8a78-5440242e780b"
+				],
+				"openminds/DatasetVersion": "a8932c7e-063c-4131-ab96-996d843998e9"
+			}
+		},
+		{
+			"@type": "siibra/attr/desc/doi/v0.1",
+			"value": "https://doi.org/10.1126/science.abb4588"
+		}
+	],
+	"regions": [
+		{
+			"@type": "siibra/atlases/region/v0.1",
+			"attributes": [
+				{
+					"@type": "siibra/attr/desc/name/v0.1",
+					"value": "telencephalon"
+				}
+			],
+			"children": [
+				{
+					"@type": "siibra/atlases/region/v0.1",
+					"attributes": [
+						{
+							"@type": "siibra/attr/desc/name/v0.1",
+							"value": "cerebral nuclei"
+						}
+					],
+					"children": [
+						{
+							"@type": "siibra/atlases/region/v0.1",
+							"attributes": [
+								{
+									"@type": "siibra/attr/desc/name/v0.1",
+									"value": "amygdala"
+								}
+							],
+							"children": [
+								{
+									"@type": "siibra/atlases/region/v0.1",
+									"attributes": [
+										{
+											"@type": "siibra/attr/desc/name/v0.1",
+											"value": "laterobasal group"
+										}
+									],
+									"children": [
+										{
+											"@type": "siibra/atlases/region/v0.1",
+											"attributes": [
+												{
+													"@type": "siibra/attr/desc/name/v0.1",
+													"value": "LB (Amygdala)"
+												}
+											],
+											"children": [
+												{
+													"@type": "siibra/atlases/region/v0.1",
+													"attributes": [
+														{
+															"@type": "siibra/attr/desc/name/v0.1",
+															"value": "LB (Amygdala) - left hemisphere"
+														}
+													],
+													"children": [
+														{
+															"@type": "siibra/atlases/region/v0.1",
+															"attributes": [
+																{
+																	"@type": "siibra/attr/desc/name/v0.1",
+																	"value": "Bl (basolateral nucleus) - left hemisphere"
+																}
+															]
+														},
+														{
+															"@type": "siibra/atlases/region/v0.1",
+															"attributes": [
+																{
+																	"@type": "siibra/attr/desc/name/v0.1",
+																	"value": "Bm (basomedial nucleus) - left hemisphere"
+																}
+															]
+														},
+														{
+															"@type": "siibra/atlases/region/v0.1",
+															"attributes": [
+																{
+																	"@type": "siibra/attr/desc/name/v0.1",
+																	"value": "La (lateral nucleus) - left hemisphere"
+																}
+															]
+														},
+														{
+															"@type": "siibra/atlases/region/v0.1",
+															"attributes": [
+																{
+																	"@type": "siibra/attr/desc/name/v0.1",
+																	"value": "Pl (paralaminar nucleus) - left hemisphere"
+																}
+															]
+														}
+													],
+													"ebrains": {
+														"minds/core/parcellationregion/v1.0.0": "708df0fa-e9a4-4c23-bd85-8957f6d30faf"
+													}
+												},
+												{
+													"@type": "siibra/atlases/region/v0.1",
+													"attributes": [
+														{
+															"@type": "siibra/attr/desc/name/v0.1",
+															"value": "LB (Amygdala) - right hemisphere"
+														}
+													],
+													"children": [
+														{
+															"@type": "siibra/atlases/region/v0.1",
+															"attributes": [
+																{
+																	"@type": "siibra/attr/desc/name/v0.1",
+																	"value": "Bl (basolateral nucleus) - right hemisphere"
+																}
+															]
+														},
+														{
+															"@type": "siibra/atlases/region/v0.1",
+															"attributes": [
+																{
+																	"@type": "siibra/attr/desc/name/v0.1",
+																	"value": "Bm (basomedial nucleus) - right hemisphere"
+																}
+															]
+														},
+														{
+															"@type": "siibra/atlases/region/v0.1",
+															"attributes": [
+																{
+																	"@type": "siibra/attr/desc/name/v0.1",
+																	"value": "La (lateral nucleus) - right hemisphere"
+																}
+															]
+														},
+														{
+															"@type": "siibra/atlases/region/v0.1",
+															"attributes": [
+																{
+																	"@type": "siibra/attr/desc/name/v0.1",
+																	"value": "Pl (paralaminar nucleus) - right hemisphere"
+																}
+															]
+														}
+													],
+													"ebrains": {
+														"minds/core/parcellationregion/v1.0.0": "708df0fa-e9a4-4c23-bd85-8957f6d30faf"
+													}
+												}
+											],
+											"ebrains": {
+												"openminds/ParcellationEntity": "84a771af-2922-433e-94a6-200a4594df87"
+											}
+										}
+									]
+								},
+								{
+									"@type": "siibra/atlases/region/v0.1",
+									"attributes": [
+										{
+											"@type": "siibra/attr/desc/name/v0.1",
+											"value": "superficial group"
+										}
+									],
+									"children": [
+										{
+											"@type": "siibra/atlases/region/v0.1",
+											"attributes": [
+												{
+													"@type": "siibra/attr/desc/name/v0.1",
+													"value": "SF (Amygdala)"
+												}
+											],
+											"children": [
+												{
+													"@type": "siibra/atlases/region/v0.1",
+													"attributes": [
+														{
+															"@type": "siibra/attr/desc/name/v0.1",
+															"value": "SF (Amygdala) - left hemisphere"
+														}
+													],
+													"children": [
+														{
+															"@type": "siibra/atlases/region/v0.1",
+															"attributes": [
+																{
+																	"@type": "siibra/attr/desc/name/v0.1",
+																	"value": "APir (amygdalopiriform transition area) - left hemisphere"
+																}
+															]
+														},
+														{
+															"@type": "siibra/atlases/region/v0.1",
+															"attributes": [
+																{
+																	"@type": "siibra/attr/desc/name/v0.1",
+																	"value": "AHid (amygdalohippocampal transition area, dorsal part) - left hemisphere"
+																}
+															]
+														},
+														{
+															"@type": "siibra/atlases/region/v0.1",
+															"attributes": [
+																{
+																	"@type": "siibra/attr/desc/name/v0.1",
+																	"value": "AHiv (amygdalohippocampal transition area, ventral part) - left hemisphere"
+																}
+															]
+														},
+														{
+															"@type": "siibra/atlases/region/v0.1",
+															"attributes": [
+																{
+																	"@type": "siibra/attr/desc/name/v0.1",
+																	"value": "VCod (ventral cortical nucleus, dorsal part) - left hemisphere"
+																}
+															]
+														},
+														{
+															"@type": "siibra/atlases/region/v0.1",
+															"attributes": [
+																{
+																	"@type": "siibra/attr/desc/name/v0.1",
+																	"value": "VCov (ventral cortical nucleus, ventral part) - left hemisphere"
+																}
+															]
+														}
+													],
+													"ebrains": {
+														"minds/core/parcellationregion/v1.0.0": "48929163-bf7b-4471-9f14-991c5225eced"
+													}
+												},
+												{
+													"@type": "siibra/atlases/region/v0.1",
+													"attributes": [
+														{
+															"@type": "siibra/attr/desc/name/v0.1",
+															"value": "SF (Amygdala) - right hemisphere"
+														}
+													],
+													"children": [
+														{
+															"@type": "siibra/atlases/region/v0.1",
+															"attributes": [
+																{
+																	"@type": "siibra/attr/desc/name/v0.1",
+																	"value": "APir (amygdalopiriform transition area) - right hemisphere"
+																}
+															]
+														},
+														{
+															"@type": "siibra/atlases/region/v0.1",
+															"attributes": [
+																{
+																	"@type": "siibra/attr/desc/name/v0.1",
+																	"value": "AHid (amygdalohippocampal transition area, dorsal part) - right hemisphere"
+																}
+															]
+														},
+														{
+															"@type": "siibra/atlases/region/v0.1",
+															"attributes": [
+																{
+																	"@type": "siibra/attr/desc/name/v0.1",
+																	"value": "AHiv (amygdalohippocampal transition area, ventral part) - right hemisphere"
+																}
+															]
+														},
+														{
+															"@type": "siibra/atlases/region/v0.1",
+															"attributes": [
+																{
+																	"@type": "siibra/attr/desc/name/v0.1",
+																	"value": "VCod (ventral cortical nucleus, dorsal part) - right hemisphere"
+																}
+															]
+														},
+														{
+															"@type": "siibra/atlases/region/v0.1",
+															"attributes": [
+																{
+																	"@type": "siibra/attr/desc/name/v0.1",
+																	"value": "VCov (ventral cortical nucleus, ventral part) - right hemisphere"
+																}
+															]
+														}
+													],
+													"ebrains": {
+														"minds/core/parcellationregion/v1.0.0": "48929163-bf7b-4471-9f14-991c5225eced"
+													}
+												}
+											],
+											"ebrains": {
+												"openminds/ParcellationEntity": "23cd08a1-cf20-4920-a286-e38bfb6a2265"
+											}
+										}
+									]
+								},
+								{
+									"@type": "siibra/atlases/region/v0.1",
+									"attributes": [
+										{
+											"@type": "siibra/attr/desc/name/v0.1",
+											"value": "fiber masses"
+										}
+									],
+									"children": [
+										{
+											"@type": "siibra/atlases/region/v0.1",
+											"attributes": [
+												{
+													"@type": "siibra/attr/desc/name/v0.1",
+													"value": "VTM (Amygdala)"
+												}
+											],
+											"children": [
+												{
+													"@type": "siibra/atlases/region/v0.1",
+													"attributes": [
+														{
+															"@type": "siibra/attr/desc/name/v0.1",
+															"value": "VTM (Amygdala) - left hemisphere"
+														}
+													],
+													"ebrains": {
+														"minds/core/parcellationregion/v1.0.0": "a964e6e6-8014-41a2-b975-754d75cbb6f2"
+													}
+												},
+												{
+													"@type": "siibra/atlases/region/v0.1",
+													"attributes": [
+														{
+															"@type": "siibra/attr/desc/name/v0.1",
+															"value": "VTM (Amygdala) - right hemisphere"
+														}
+													],
+													"ebrains": {
+														"minds/core/parcellationregion/v1.0.0": "a964e6e6-8014-41a2-b975-754d75cbb6f2"
+													}
+												}
+											],
+											"ebrains": {
+												"openminds/ParcellationEntity": "3cd2738d-3b8c-46dc-ac4e-cd207b591199"
+											}
+										},
+										{
+											"@type": "siibra/atlases/region/v0.1",
+											"attributes": [
+												{
+													"@type": "siibra/attr/desc/name/v0.1",
+													"value": "IF (Amygdala)"
+												}
+											],
+											"children": [
+												{
+													"@type": "siibra/atlases/region/v0.1",
+													"attributes": [
+														{
+															"@type": "siibra/attr/desc/name/v0.1",
+															"value": "IF (Amygdala) - left hemisphere"
+														}
+													],
+													"children": [
+														{
+															"@type": "siibra/atlases/region/v0.1",
+															"attributes": [
+																{
+																	"@type": "siibra/attr/desc/name/v0.1",
+																	"value": "ice (intermediate central fiber masses) - left hemisphere"
+																}
+															]
+														},
+														{
+															"@type": "siibra/atlases/region/v0.1",
+															"attributes": [
+																{
+																	"@type": "siibra/attr/desc/name/v0.1",
+																	"value": "iol (intermediate orolateral fiber masses) - left hemisphere"
+																}
+															]
+														},
+														{
+															"@type": "siibra/atlases/region/v0.1",
+															"attributes": [
+																{
+																	"@type": "siibra/attr/desc/name/v0.1",
+																	"value": "ld (Lamella dorsalis) - left hemisphere"
+																}
+															]
+														}
+													],
+													"ebrains": {
+														"minds/core/parcellationregion/v1.0.0": "5a1391c8-6056-40e4-a19b-3774df42bd07"
+													}
+												},
+												{
+													"@type": "siibra/atlases/region/v0.1",
+													"attributes": [
+														{
+															"@type": "siibra/attr/desc/name/v0.1",
+															"value": "IF (Amygdala) - right hemisphere"
+														}
+													],
+													"children": [
+														{
+															"@type": "siibra/atlases/region/v0.1",
+															"attributes": [
+																{
+																	"@type": "siibra/attr/desc/name/v0.1",
+																	"value": "ice (intermediate central fiber masses) - right hemisphere"
+																}
+															]
+														},
+														{
+															"@type": "siibra/atlases/region/v0.1",
+															"attributes": [
+																{
+																	"@type": "siibra/attr/desc/name/v0.1",
+																	"value": "iol (intermediate orolateral fiber masses) - right hemisphere"
+																}
+															]
+														},
+														{
+															"@type": "siibra/atlases/region/v0.1",
+															"attributes": [
+																{
+																	"@type": "siibra/attr/desc/name/v0.1",
+																	"value": "ld (Lamella dorsalis) - right hemisphere"
+																}
+															]
+														}
+													],
+													"ebrains": {
+														"minds/core/parcellationregion/v1.0.0": "5a1391c8-6056-40e4-a19b-3774df42bd07"
+													}
+												}
+											],
+											"ebrains": {
+												"openminds/ParcellationEntity": "163e9ecb-9fcf-4a1c-8d50-d0bb09fd5b8c"
+											}
+										},
+										{
+											"@type": "siibra/atlases/region/v0.1",
+											"attributes": [
+												{
+													"@type": "siibra/attr/desc/name/v0.1",
+													"value": "MF (Amygdala)"
+												}
+											],
+											"children": [
+												{
+													"@type": "siibra/atlases/region/v0.1",
+													"attributes": [
+														{
+															"@type": "siibra/attr/desc/name/v0.1",
+															"value": "MF (Amygdala) - left hemisphere"
+														}
+													],
+													"children": [
+														{
+															"@type": "siibra/atlases/region/v0.1",
+															"attributes": [
+																{
+																	"@type": "siibra/attr/desc/name/v0.1",
+																	"value": "icm (intermediate caudomedial fiber masses) - left hemisphere"
+																}
+															]
+														},
+														{
+															"@type": "siibra/atlases/region/v0.1",
+															"attributes": [
+																{
+																	"@type": "siibra/attr/desc/name/v0.1",
+																	"value": "lm (Lamella medialis) - left hemisphere"
+																}
+															]
+														}
+													],
+													"ebrains": {
+														"minds/core/parcellationregion/v1.0.0": "3741c788-9412-4b8e-9ab4-9ca2d3a715ca"
+													}
+												},
+												{
+													"@type": "siibra/atlases/region/v0.1",
+													"attributes": [
+														{
+															"@type": "siibra/attr/desc/name/v0.1",
+															"value": "MF (Amygdala) - right hemisphere"
+														}
+													],
+													"children": [
+														{
+															"@type": "siibra/atlases/region/v0.1",
+															"attributes": [
+																{
+																	"@type": "siibra/attr/desc/name/v0.1",
+																	"value": "icm (intermediate caudomedial fiber masses) - right hemisphere"
+																}
+															]
+														},
+														{
+															"@type": "siibra/atlases/region/v0.1",
+															"attributes": [
+																{
+																	"@type": "siibra/attr/desc/name/v0.1",
+																	"value": "lm (Lamella medialis) - right hemisphere"
+																}
+															]
+														}
+													],
+													"ebrains": {
+														"minds/core/parcellationregion/v1.0.0": "3741c788-9412-4b8e-9ab4-9ca2d3a715ca"
+													}
+												}
+											],
+											"ebrains": {
+												"openminds/ParcellationEntity": "12ce6ef0-5a5e-413b-8acd-ced8e023ddc7"
+											}
+										}
+									]
+								},
+								{
+									"@type": "siibra/atlases/region/v0.1",
+									"attributes": [
+										{
+											"@type": "siibra/attr/desc/name/v0.1",
+											"value": "AStr (amygdalostriatal transition zone)"
+										}
+									],
+									"children": [
+										{
+											"@type": "siibra/atlases/region/v0.1",
+											"attributes": [
+												{
+													"@type": "siibra/attr/desc/name/v0.1",
+													"value": "AStr (amygdalostriatal transition zone) - left hemisphere"
+												}
+											],
+											"children": []
+										},
+										{
+											"@type": "siibra/atlases/region/v0.1",
+											"attributes": [
+												{
+													"@type": "siibra/attr/desc/name/v0.1",
+													"value": "AStr (amygdalostriatal transition zone) - right hemisphere"
+												}
+											],
+											"children": []
+										}
+									]
+								},
+								{
+									"@type": "siibra/atlases/region/v0.1",
+									"attributes": [
+										{
+											"@type": "siibra/attr/desc/name/v0.1",
+											"value": "centromedial group"
+										}
+									],
+									"children": [
+										{
+											"@type": "siibra/atlases/region/v0.1",
+											"attributes": [
+												{
+													"@type": "siibra/attr/desc/name/v0.1",
+													"value": "CM (Amygdala)"
+												}
+											],
+											"children": [
+												{
+													"@type": "siibra/atlases/region/v0.1",
+													"attributes": [
+														{
+															"@type": "siibra/attr/desc/name/v0.1",
+															"value": "CM (Amygdala) - left hemisphere"
+														}
+													],
+													"children": [
+														{
+															"@type": "siibra/atlases/region/v0.1",
+															"attributes": [
+																{
+																	"@type": "siibra/attr/desc/name/v0.1",
+																	"value": "Ce (central nucleus) - left hemisphere"
+																}
+															]
+														},
+														{
+															"@type": "siibra/atlases/region/v0.1",
+															"attributes": [
+																{
+																	"@type": "siibra/attr/desc/name/v0.1",
+																	"value": "Me (medial nucleus) - left hemisphere"
+																}
+															]
+														},
+														{
+															"@type": "siibra/atlases/region/v0.1",
+															"attributes": [
+																{
+																	"@type": "siibra/attr/desc/name/v0.1",
+																	"value": "AAA (anterior amygdaloid area) - left hemisphere"
+																}
+															]
+														}
+													],
+													"ebrains": {
+														"minds/core/parcellationregion/v1.0.0": "7aba8aef-6430-4fa7-ab54-8ecac558faed"
+													}
+												},
+												{
+													"@type": "siibra/atlases/region/v0.1",
+													"attributes": [
+														{
+															"@type": "siibra/attr/desc/name/v0.1",
+															"value": "CM (Amygdala) - right hemisphere"
+														}
+													],
+													"children": [
+														{
+															"@type": "siibra/atlases/region/v0.1",
+															"attributes": [
+																{
+																	"@type": "siibra/attr/desc/name/v0.1",
+																	"value": "Ce (central nucleus) - right hemisphere"
+																}
+															]
+														},
+														{
+															"@type": "siibra/atlases/region/v0.1",
+															"attributes": [
+																{
+																	"@type": "siibra/attr/desc/name/v0.1",
+																	"value": "Me (medial nucleus) - right hemisphere"
+																}
+															]
+														},
+														{
+															"@type": "siibra/atlases/region/v0.1",
+															"attributes": [
+																{
+																	"@type": "siibra/attr/desc/name/v0.1",
+																	"value": "AAA (anterior amygdaloid area) - right hemisphere"
+																}
+															]
+														}
+													],
+													"ebrains": {
+														"minds/core/parcellationregion/v1.0.0": "7aba8aef-6430-4fa7-ab54-8ecac558faed"
+													}
+												}
+											],
+											"ebrains": {
+												"openminds/ParcellationEntity": "2976e533-2d73-42a1-918b-bc4ae4f16243"
+											}
+										}
+									]
+								}
+							]
+						}
+					]
+				},
+				{
+					"@type": "siibra/atlases/region/v0.1",
+					"attributes": [
+						{
+							"@type": "siibra/attr/desc/name/v0.1",
+							"value": "cerebral cortex"
+						}
+					],
+					"children": [
+						{
+							"@type": "siibra/atlases/region/v0.1",
+							"attributes": [
+								{
+									"@type": "siibra/attr/desc/name/v0.1",
+									"value": "parietal lobe"
+								}
+							],
+							"children": [
+								{
+									"@type": "siibra/atlases/region/v0.1",
+									"attributes": [
+										{
+											"@type": "siibra/attr/desc/name/v0.1",
+											"value": "parieto-occipital sulcus"
+										}
+									],
+									"children": [
+										{
+											"@type": "siibra/atlases/region/v0.1",
+											"attributes": [
+												{
+													"@type": "siibra/attr/desc/name/v0.1",
+													"value": "Area hPO1 (POS)"
+												}
+											],
+											"children": [
+												{
+													"@type": "siibra/atlases/region/v0.1",
+													"attributes": [
+														{
+															"@type": "siibra/attr/desc/name/v0.1",
+															"value": "Area hPO1 (POS) - left hemisphere"
+														}
+													],
+													"ebrains": {
+														"minds/core/parcellationregion/v1.0.0": "a78998c2-99d4-4738-bbda-82a317f713f1"
+													}
+												},
+												{
+													"@type": "siibra/atlases/region/v0.1",
+													"attributes": [
+														{
+															"@type": "siibra/attr/desc/name/v0.1",
+															"value": "Area hPO1 (POS) - right hemisphere"
+														}
+													],
+													"ebrains": {
+														"minds/core/parcellationregion/v1.0.0": "a78998c2-99d4-4738-bbda-82a317f713f1"
+													}
+												}
+											],
+											"ebrains": {
+												"openminds/ParcellationEntity": "c5462960-2a33-48cc-84e6-9266e95a587f"
+											}
+										}
+									]
+								},
+								{
+									"@type": "siibra/atlases/region/v0.1",
+									"attributes": [
+										{
+											"@type": "siibra/attr/desc/name/v0.1",
+											"value": "intraparietal sulcus"
+										}
+									],
+									"children": [
+										{
+											"@type": "siibra/atlases/region/v0.1",
+											"attributes": [
+												{
+													"@type": "siibra/attr/desc/name/v0.1",
+													"value": "Area hIP7 (IPS)"
+												}
+											],
+											"children": [
+												{
+													"@type": "siibra/atlases/region/v0.1",
+													"attributes": [
+														{
+															"@type": "siibra/attr/desc/name/v0.1",
+															"value": "Area hIP7 (IPS) - left hemisphere"
+														}
+													],
+													"ebrains": {
+														"minds/core/parcellationregion/v1.0.0": "9c6c3c96-8129-4e0e-aa22-a0fb435aab45"
+													}
+												},
+												{
+													"@type": "siibra/atlases/region/v0.1",
+													"attributes": [
+														{
+															"@type": "siibra/attr/desc/name/v0.1",
+															"value": "Area hIP7 (IPS) - right hemisphere"
+														}
+													],
+													"ebrains": {
+														"minds/core/parcellationregion/v1.0.0": "9c6c3c96-8129-4e0e-aa22-a0fb435aab45"
+													}
+												}
+											],
+											"ebrains": {
+												"openminds/ParcellationEntity": "b32a69b4-5f0f-4913-8577-12aae775a56f"
+											}
+										},
+										{
+											"@type": "siibra/atlases/region/v0.1",
+											"attributes": [
+												{
+													"@type": "siibra/attr/desc/name/v0.1",
+													"value": "Area hIP4 (IPS)"
+												}
+											],
+											"children": [
+												{
+													"@type": "siibra/atlases/region/v0.1",
+													"attributes": [
+														{
+															"@type": "siibra/attr/desc/name/v0.1",
+															"value": "Area hIP4 (IPS) - left hemisphere"
+														}
+													],
+													"ebrains": {
+														"minds/core/parcellationregion/v1.0.0": "5875bfe2-99ca-4e50-bce2-61c201c3dd54"
+													}
+												},
+												{
+													"@type": "siibra/atlases/region/v0.1",
+													"attributes": [
+														{
+															"@type": "siibra/attr/desc/name/v0.1",
+															"value": "Area hIP4 (IPS) - right hemisphere"
+														}
+													],
+													"ebrains": {
+														"minds/core/parcellationregion/v1.0.0": "5875bfe2-99ca-4e50-bce2-61c201c3dd54"
+													}
+												}
+											],
+											"ebrains": {
+												"openminds/ParcellationEntity": "72d20dc4-9d1c-4f20-8fca-90d62a8df505"
+											}
+										},
+										{
+											"@type": "siibra/atlases/region/v0.1",
+											"attributes": [
+												{
+													"@type": "siibra/attr/desc/name/v0.1",
+													"value": "Area hIP5 (IPS)"
+												}
+											],
+											"children": [
+												{
+													"@type": "siibra/atlases/region/v0.1",
+													"attributes": [
+														{
+															"@type": "siibra/attr/desc/name/v0.1",
+															"value": "Area hIP5 (IPS) - left hemisphere"
+														}
+													],
+													"ebrains": {
+														"minds/core/parcellationregion/v1.0.0": "f9717dec-0310-4078-a4ae-294170b4fb37"
+													}
+												},
+												{
+													"@type": "siibra/atlases/region/v0.1",
+													"attributes": [
+														{
+															"@type": "siibra/attr/desc/name/v0.1",
+															"value": "Area hIP5 (IPS) - right hemisphere"
+														}
+													],
+													"ebrains": {
+														"minds/core/parcellationregion/v1.0.0": "f9717dec-0310-4078-a4ae-294170b4fb37"
+													}
+												}
+											],
+											"ebrains": {
+												"openminds/ParcellationEntity": "02f2f3dc-ebb7-4ea1-af7a-0af7d6967852"
+											}
+										},
+										{
+											"@type": "siibra/atlases/region/v0.1",
+											"attributes": [
+												{
+													"@type": "siibra/attr/desc/name/v0.1",
+													"value": "Area hIP6 (IPS)"
+												}
+											],
+											"children": [
+												{
+													"@type": "siibra/atlases/region/v0.1",
+													"attributes": [
+														{
+															"@type": "siibra/attr/desc/name/v0.1",
+															"value": "Area hIP6 (IPS) - left hemisphere"
+														}
+													],
+													"ebrains": {
+														"minds/core/parcellationregion/v1.0.0": "b9975f8e-f484-4e82-883a-5fd765855ae0"
+													}
+												},
+												{
+													"@type": "siibra/atlases/region/v0.1",
+													"attributes": [
+														{
+															"@type": "siibra/attr/desc/name/v0.1",
+															"value": "Area hIP6 (IPS) - right hemisphere"
+														}
+													],
+													"ebrains": {
+														"minds/core/parcellationregion/v1.0.0": "b9975f8e-f484-4e82-883a-5fd765855ae0"
+													}
+												}
+											],
+											"ebrains": {
+												"openminds/ParcellationEntity": "6bbec96a-cb61-4890-a984-7c8532379a49"
+											}
+										},
+										{
+											"@type": "siibra/atlases/region/v0.1",
+											"attributes": [
+												{
+													"@type": "siibra/attr/desc/name/v0.1",
+													"value": "Area hIP8 (IPS)"
+												}
+											],
+											"children": [
+												{
+													"@type": "siibra/atlases/region/v0.1",
+													"attributes": [
+														{
+															"@type": "siibra/attr/desc/name/v0.1",
+															"value": "Area hIP8 (IPS) - left hemisphere"
+														}
+													],
+													"ebrains": {
+														"minds/core/parcellationregion/v1.0.0": "a2c1acc7-7fdc-4fbd-90ee-729eda7fdff3"
+													}
+												},
+												{
+													"@type": "siibra/atlases/region/v0.1",
+													"attributes": [
+														{
+															"@type": "siibra/attr/desc/name/v0.1",
+															"value": "Area hIP8 (IPS) - right hemisphere"
+														}
+													],
+													"ebrains": {
+														"minds/core/parcellationregion/v1.0.0": "a2c1acc7-7fdc-4fbd-90ee-729eda7fdff3"
+													}
+												}
+											],
+											"ebrains": {
+												"openminds/ParcellationEntity": "da155dad-7504-462f-8807-00acbb0247bd"
+											}
+										}
+									]
+								}
+							]
+						},
+						{
+							"@type": "siibra/atlases/region/v0.1",
+							"attributes": [
+								{
+									"@type": "siibra/attr/desc/name/v0.1",
+									"value": "occipital lobe"
+								}
+							],
+							"children": [
+								{
+									"@type": "siibra/atlases/region/v0.1",
+									"attributes": [
+										{
+											"@type": "siibra/attr/desc/name/v0.1",
+											"value": "dorsal occipital cortex"
+										}
+									],
+									"children": [
+										{
+											"@type": "siibra/atlases/region/v0.1",
+											"attributes": [
+												{
+													"@type": "siibra/attr/desc/name/v0.1",
+													"value": "Area hOc6 (POS)"
+												}
+											],
+											"children": [
+												{
+													"@type": "siibra/atlases/region/v0.1",
+													"attributes": [
+														{
+															"@type": "siibra/attr/desc/name/v0.1",
+															"value": "Area hOc6 (POS) - left hemisphere"
+														}
+													],
+													"ebrains": {
+														"minds/core/parcellationregion/v1.0.0": "d72e0210-a910-4b15-bcaf-80c3433cd3e0"
+													}
+												},
+												{
+													"@type": "siibra/atlases/region/v0.1",
+													"attributes": [
+														{
+															"@type": "siibra/attr/desc/name/v0.1",
+															"value": "Area hOc6 (POS) - right hemisphere"
+														}
+													],
+													"ebrains": {
+														"minds/core/parcellationregion/v1.0.0": "d72e0210-a910-4b15-bcaf-80c3433cd3e0"
+													}
+												}
+											],
+											"ebrains": {
+												"openminds/ParcellationEntity": "8788b2b8-b922-4ec6-af81-9e1c13c9164e"
+											}
+										}
+									]
+								},
+								{
+									"@type": "siibra/atlases/region/v0.1",
+									"attributes": [
+										{
+											"@type": "siibra/attr/desc/name/v0.1",
+											"value": "ventral occipital cortex"
+										}
+									],
+									"children": [
+										{
+											"@type": "siibra/atlases/region/v0.1",
+											"attributes": [
+												{
+													"@type": "siibra/attr/desc/name/v0.1",
+													"value": "Area hOc3v (LingG)"
+												}
+											],
+											"children": [
+												{
+													"@type": "siibra/atlases/region/v0.1",
+													"attributes": [
+														{
+															"@type": "siibra/attr/desc/name/v0.1",
+															"value": "Area hOc3v (LingG) - left hemisphere"
+														}
+													],
+													"ebrains": {
+														"minds/core/parcellationregion/v1.0.0": "0d6392fd-b905-4bc3-bac9-fc44d8990a30"
+													}
+												},
+												{
+													"@type": "siibra/atlases/region/v0.1",
+													"attributes": [
+														{
+															"@type": "siibra/attr/desc/name/v0.1",
+															"value": "Area hOc3v (LingG) - right hemisphere"
+														}
+													],
+													"ebrains": {
+														"minds/core/parcellationregion/v1.0.0": "0d6392fd-b905-4bc3-bac9-fc44d8990a30"
+													}
+												}
+											],
+											"ebrains": {
+												"openminds/ParcellationEntity": "cfa362c7-e2fc-4c3a-93d1-d587a1d8da65"
+											}
+										}
+									]
+								},
+								{
+									"@type": "siibra/atlases/region/v0.1",
+									"attributes": [
+										{
+											"@type": "siibra/attr/desc/name/v0.1",
+											"value": "occipital cortex"
+										}
+									],
+									"children": [
+										{
+											"@type": "siibra/atlases/region/v0.1",
+											"attributes": [
+												{
+													"@type": "siibra/attr/desc/name/v0.1",
+													"value": "Area hOc2 (V2, 18)"
+												}
+											],
+											"children": [
+												{
+													"@type": "siibra/atlases/region/v0.1",
+													"attributes": [
+														{
+															"@type": "siibra/attr/desc/name/v0.1",
+															"value": "Area hOc2 (V2, 18) - left hemisphere"
+														}
+													],
+													"ebrains": {
+														"minds/core/parcellationregion/v1.0.0": "04674a3c-bb3a-495e-a466-206355e630bd"
+													}
+												},
+												{
+													"@type": "siibra/atlases/region/v0.1",
+													"attributes": [
+														{
+															"@type": "siibra/attr/desc/name/v0.1",
+															"value": "Area hOc2 (V2, 18) - right hemisphere"
+														}
+													],
+													"ebrains": {
+														"minds/core/parcellationregion/v1.0.0": "04674a3c-bb3a-495e-a466-206355e630bd"
+													}
+												}
+											],
+											"ebrains": {
+												"openminds/ParcellationEntity": "a9f05023-7239-470d-b4bc-4c553ef24fbc"
+											}
+										},
+										{
+											"@type": "siibra/atlases/region/v0.1",
+											"attributes": [
+												{
+													"@type": "siibra/attr/desc/name/v0.1",
+													"value": "Area hOc1 (V1, 17, CalcS)"
+												}
+											],
+											"children": [
+												{
+													"@type": "siibra/atlases/region/v0.1",
+													"attributes": [
+														{
+															"@type": "siibra/attr/desc/name/v0.1",
+															"value": "Area hOc1 (V1, 17, CalcS) - left hemisphere"
+														}
+													],
+													"ebrains": {
+														"minds/core/parcellationregion/v1.0.0": "5151ab8f-d8cb-4e67-a449-afe2a41fb007"
+													}
+												},
+												{
+													"@type": "siibra/atlases/region/v0.1",
+													"attributes": [
+														{
+															"@type": "siibra/attr/desc/name/v0.1",
+															"value": "Area hOc1 (V1, 17, CalcS) - right hemisphere"
+														}
+													],
+													"ebrains": {
+														"minds/core/parcellationregion/v1.0.0": "5151ab8f-d8cb-4e67-a449-afe2a41fb007"
+													}
+												}
+											],
+											"ebrains": {
+												"openminds/ParcellationEntity": "9f478e0a-3b2d-4324-a817-cc22f73acdc6"
+											}
+										}
+									]
+								},
+								{
+									"@type": "siibra/atlases/region/v0.1",
+									"attributes": [
+										{
+											"@type": "siibra/attr/desc/name/v0.1",
+											"value": "lateral occipital cortex"
+										}
+									],
+									"children": [
+										{
+											"@type": "siibra/atlases/region/v0.1",
+											"attributes": [
+												{
+													"@type": "siibra/attr/desc/name/v0.1",
+													"value": "Area hOc5 (LOC)"
+												}
+											],
+											"children": [
+												{
+													"@type": "siibra/atlases/region/v0.1",
+													"attributes": [
+														{
+															"@type": "siibra/attr/desc/name/v0.1",
+															"value": "Area hOc5 (LOC) - left hemisphere"
+														}
+													],
+													"ebrains": {
+														"minds/core/parcellationregion/v1.0.0": "b40afb5a-e6a1-47b6-8a3e-1f8a20fbf99a"
+													}
+												},
+												{
+													"@type": "siibra/atlases/region/v0.1",
+													"attributes": [
+														{
+															"@type": "siibra/attr/desc/name/v0.1",
+															"value": "Area hOc5 (LOC) - right hemisphere"
+														}
+													],
+													"ebrains": {
+														"minds/core/parcellationregion/v1.0.0": "b40afb5a-e6a1-47b6-8a3e-1f8a20fbf99a"
+													}
+												}
+											],
+											"ebrains": {
+												"openminds/ParcellationEntity": "59937c5e-0ad5-43a5-9f07-747801474dfc"
+											}
+										}
+									]
+								}
+							]
+						},
+						{
+							"@type": "siibra/atlases/region/v0.1",
+							"attributes": [
+								{
+									"@type": "siibra/attr/desc/name/v0.1",
+									"value": "frontal lobe"
+								}
+							],
+							"children": [
+								{
+									"@type": "siibra/atlases/region/v0.1",
+									"attributes": [
+										{
+											"@type": "siibra/attr/desc/name/v0.1",
+											"value": "inferior frontal sulcus"
+										}
+									],
+									"children": [
+										{
+											"@type": "siibra/atlases/region/v0.1",
+											"attributes": [
+												{
+													"@type": "siibra/attr/desc/name/v0.1",
+													"value": "Area IFJ1 (IFS,PreCS)"
+												}
+											],
+											"children": [
+												{
+													"@type": "siibra/atlases/region/v0.1",
+													"attributes": [
+														{
+															"@type": "siibra/attr/desc/name/v0.1",
+															"value": "Area IFJ1 (IFS,PreCS) - left hemisphere"
+														}
+													]
+												},
+												{
+													"@type": "siibra/atlases/region/v0.1",
+													"attributes": [
+														{
+															"@type": "siibra/attr/desc/name/v0.1",
+															"value": "Area IFJ1 (IFS,PreCS) - right hemisphere"
+														}
+													]
+												}
+											],
+											"ebrains": {
+												"openminds/ParcellationEntity": "1c9745c5-32f4-45a7-8f0c-8384d7f83271"
+											}
+										},
+										{
+											"@type": "siibra/atlases/region/v0.1",
+											"attributes": [
+												{
+													"@type": "siibra/attr/desc/name/v0.1",
+													"value": "Area IFS4 (IFS)"
+												}
+											],
+											"children": [
+												{
+													"@type": "siibra/atlases/region/v0.1",
+													"attributes": [
+														{
+															"@type": "siibra/attr/desc/name/v0.1",
+															"value": "Area IFS4 (IFS) - left hemisphere"
+														}
+													]
+												},
+												{
+													"@type": "siibra/atlases/region/v0.1",
+													"attributes": [
+														{
+															"@type": "siibra/attr/desc/name/v0.1",
+															"value": "Area IFS4 (IFS) - right hemisphere"
+														}
+													]
+												}
+											],
+											"ebrains": {
+												"openminds/ParcellationEntity": "efebfcda-c167-41c9-8f5a-78f25508610e"
+											}
+										},
+										{
+											"@type": "siibra/atlases/region/v0.1",
+											"attributes": [
+												{
+													"@type": "siibra/attr/desc/name/v0.1",
+													"value": "Area IFS2 (IFS)"
+												}
+											],
+											"children": [
+												{
+													"@type": "siibra/atlases/region/v0.1",
+													"attributes": [
+														{
+															"@type": "siibra/attr/desc/name/v0.1",
+															"value": "Area IFS2 (IFS) - left hemisphere"
+														}
+													]
+												},
+												{
+													"@type": "siibra/atlases/region/v0.1",
+													"attributes": [
+														{
+															"@type": "siibra/attr/desc/name/v0.1",
+															"value": "Area IFS2 (IFS) - right hemisphere"
+														}
+													]
+												}
+											],
+											"ebrains": {
+												"openminds/ParcellationEntity": "2df973b1-7b20-41db-a97c-806a914a17a7"
+											}
+										},
+										{
+											"@type": "siibra/atlases/region/v0.1",
+											"attributes": [
+												{
+													"@type": "siibra/attr/desc/name/v0.1",
+													"value": "Area IFS1 (IFS)"
+												}
+											],
+											"children": [
+												{
+													"@type": "siibra/atlases/region/v0.1",
+													"attributes": [
+														{
+															"@type": "siibra/attr/desc/name/v0.1",
+															"value": "Area IFS1 (IFS) - left hemisphere"
+														}
+													]
+												},
+												{
+													"@type": "siibra/atlases/region/v0.1",
+													"attributes": [
+														{
+															"@type": "siibra/attr/desc/name/v0.1",
+															"value": "Area IFS1 (IFS) - right hemisphere"
+														}
+													]
+												}
+											],
+											"ebrains": {
+												"openminds/ParcellationEntity": "2bde320f-0c94-45a9-80bc-8fb6becf7b32"
+											}
+										},
+										{
+											"@type": "siibra/atlases/region/v0.1",
+											"attributes": [
+												{
+													"@type": "siibra/attr/desc/name/v0.1",
+													"value": "Area IFS3 (IFS)"
+												}
+											],
+											"children": [
+												{
+													"@type": "siibra/atlases/region/v0.1",
+													"attributes": [
+														{
+															"@type": "siibra/attr/desc/name/v0.1",
+															"value": "Area IFS3 (IFS) - left hemisphere"
+														}
+													]
+												},
+												{
+													"@type": "siibra/atlases/region/v0.1",
+													"attributes": [
+														{
+															"@type": "siibra/attr/desc/name/v0.1",
+															"value": "Area IFS3 (IFS) - right hemisphere"
+														}
+													]
+												}
+											],
+											"ebrains": {
+												"openminds/ParcellationEntity": "b75d0fba-b09f-4e2d-a4a1-573630105fb3"
+											}
+										},
+										{
+											"@type": "siibra/atlases/region/v0.1",
+											"attributes": [
+												{
+													"@type": "siibra/attr/desc/name/v0.1",
+													"value": "Area IFJ2 (IFS,PreCS)"
+												}
+											],
+											"children": [
+												{
+													"@type": "siibra/atlases/region/v0.1",
+													"attributes": [
+														{
+															"@type": "siibra/attr/desc/name/v0.1",
+															"value": "Area IFJ2 (IFS,PreCS) - left hemisphere"
+														}
+													]
+												},
+												{
+													"@type": "siibra/atlases/region/v0.1",
+													"attributes": [
+														{
+															"@type": "siibra/attr/desc/name/v0.1",
+															"value": "Area IFJ2 (IFS,PreCS) - right hemisphere"
+														}
+													]
+												}
+											],
+											"ebrains": {
+												"openminds/ParcellationEntity": "d5399b6e-2e96-49f4-bffd-7b07a469df44"
+											}
+										}
+									]
+								},
+								{
+									"@type": "siibra/atlases/region/v0.1",
+									"attributes": [
+										{
+											"@type": "siibra/attr/desc/name/v0.1",
+											"value": "middle frontal gyrus"
+										}
+									],
+									"children": [
+										{
+											"@type": "siibra/atlases/region/v0.1",
+											"attributes": [
+												{
+													"@type": "siibra/attr/desc/name/v0.1",
+													"value": "MFG1"
+												}
+											],
+											"children": [
+												{
+													"@type": "siibra/atlases/region/v0.1",
+													"attributes": [
+														{
+															"@type": "siibra/attr/desc/name/v0.1",
+															"value": "MFG1 - left hemisphere"
+														}
+													]
+												},
+												{
+													"@type": "siibra/atlases/region/v0.1",
+													"attributes": [
+														{
+															"@type": "siibra/attr/desc/name/v0.1",
+															"value": "MFG1 - right hemisphere"
+														}
+													]
+												}
+											]
+										},
+										{
+											"@type": "siibra/atlases/region/v0.1",
+											"attributes": [
+												{
+													"@type": "siibra/attr/desc/name/v0.1",
+													"value": "MFG2"
+												}
+											],
+											"children": [
+												{
+													"@type": "siibra/atlases/region/v0.1",
+													"attributes": [
+														{
+															"@type": "siibra/attr/desc/name/v0.1",
+															"value": "MFG2 - left hemisphere"
+														}
+													]
+												},
+												{
+													"@type": "siibra/atlases/region/v0.1",
+													"attributes": [
+														{
+															"@type": "siibra/attr/desc/name/v0.1",
+															"value": "MFG2 - right hemisphere"
+														}
+													]
+												}
+											]
+										}
+									]
+								},
+								{
+									"@type": "siibra/atlases/region/v0.1",
+									"attributes": [
+										{
+											"@type": "siibra/attr/desc/name/v0.1",
+											"value": "dorsal precentral gyrus"
+										}
+									],
+									"children": [
+										{
+											"@type": "siibra/atlases/region/v0.1",
+											"attributes": [
+												{
+													"@type": "siibra/attr/desc/name/v0.1",
+													"value": "Area 6d2 (PreCG)"
+												}
+											],
+											"children": [
+												{
+													"@type": "siibra/atlases/region/v0.1",
+													"attributes": [
+														{
+															"@type": "siibra/attr/desc/name/v0.1",
+															"value": "Area 6d2 (PreCG) - left hemisphere"
+														}
+													],
+													"ebrains": {
+														"minds/core/parcellationregion/v1.0.0": "963c5281-67df-4d41-9b91-60b31cf150c0"
+													}
+												},
+												{
+													"@type": "siibra/atlases/region/v0.1",
+													"attributes": [
+														{
+															"@type": "siibra/attr/desc/name/v0.1",
+															"value": "Area 6d2 (PreCG) - right hemisphere"
+														}
+													],
+													"ebrains": {
+														"minds/core/parcellationregion/v1.0.0": "963c5281-67df-4d41-9b91-60b31cf150c0"
+													}
+												}
+											],
+											"ebrains": {
+												"openminds/ParcellationEntity": "582fa4cb-a923-46b8-a901-37d788015c61"
+											}
+										},
+										{
+											"@type": "siibra/atlases/region/v0.1",
+											"attributes": [
+												{
+													"@type": "siibra/attr/desc/name/v0.1",
+													"value": "Area 6d1 (PreCG)"
+												}
+											],
+											"children": [
+												{
+													"@type": "siibra/atlases/region/v0.1",
+													"attributes": [
+														{
+															"@type": "siibra/attr/desc/name/v0.1",
+															"value": "Area 6d1 (PreCG) - left hemisphere"
+														}
+													],
+													"ebrains": {
+														"minds/core/parcellationregion/v1.0.0": "a802f3dc-b7e5-48b7-9845-832a6e6f9b1c"
+													}
+												},
+												{
+													"@type": "siibra/atlases/region/v0.1",
+													"attributes": [
+														{
+															"@type": "siibra/attr/desc/name/v0.1",
+															"value": "Area 6d1 (PreCG) - right hemisphere"
+														}
+													],
+													"ebrains": {
+														"minds/core/parcellationregion/v1.0.0": "a802f3dc-b7e5-48b7-9845-832a6e6f9b1c"
+													}
+												}
+											],
+											"ebrains": {
+												"openminds/ParcellationEntity": "7e13f431-78ab-4b01-9f9e-786958a00885"
+											}
+										}
+									]
+								},
+								{
+									"@type": "siibra/atlases/region/v0.1",
+									"attributes": [
+										{
+											"@type": "siibra/attr/desc/name/v0.1",
+											"value": "posterior medial superior frontal gyrus"
+										}
+									],
+									"children": [
+										{
+											"@type": "siibra/atlases/region/v0.1",
+											"attributes": [
+												{
+													"@type": "siibra/attr/desc/name/v0.1",
+													"value": "Area 6ma (preSMA, mesial SFG)"
+												}
+											],
+											"children": [
+												{
+													"@type": "siibra/atlases/region/v0.1",
+													"attributes": [
+														{
+															"@type": "siibra/attr/desc/name/v0.1",
+															"value": "Area 6ma (preSMA, mesial SFG) - left hemisphere"
+														}
+													],
+													"ebrains": {
+														"minds/core/parcellationregion/v1.0.0": "07b4c6a1-8a24-4f88-8f73-b2ea06e1c2f3"
+													}
+												},
+												{
+													"@type": "siibra/atlases/region/v0.1",
+													"attributes": [
+														{
+															"@type": "siibra/attr/desc/name/v0.1",
+															"value": "Area 6ma (preSMA, mesial SFG) - right hemisphere"
+														}
+													],
+													"ebrains": {
+														"minds/core/parcellationregion/v1.0.0": "07b4c6a1-8a24-4f88-8f73-b2ea06e1c2f3"
+													}
+												}
+											],
+											"ebrains": {
+												"openminds/ParcellationEntity": "9bafc198-c5b5-481d-adaf-c80fb952a536"
+											}
+										}
+									]
+								},
+								{
+									"@type": "siibra/atlases/region/v0.1",
+									"attributes": [
+										{
+											"@type": "siibra/attr/desc/name/v0.1",
+											"value": "superior frontal sulcus"
+										}
+									],
+									"children": [
+										{
+											"@type": "siibra/atlases/region/v0.1",
+											"attributes": [
+												{
+													"@type": "siibra/attr/desc/name/v0.1",
+													"value": "Area 6d3 (SFS)"
+												}
+											],
+											"children": [
+												{
+													"@type": "siibra/atlases/region/v0.1",
+													"attributes": [
+														{
+															"@type": "siibra/attr/desc/name/v0.1",
+															"value": "Area 6d3 (SFS) - left hemisphere"
+														}
+													],
+													"ebrains": {
+														"minds/core/parcellationregion/v1.0.0": "266c1ada-1840-462f-8223-7ff2df457552"
+													}
+												},
+												{
+													"@type": "siibra/atlases/region/v0.1",
+													"attributes": [
+														{
+															"@type": "siibra/attr/desc/name/v0.1",
+															"value": "Area 6d3 (SFS) - right hemisphere"
+														}
+													],
+													"ebrains": {
+														"minds/core/parcellationregion/v1.0.0": "266c1ada-1840-462f-8223-7ff2df457552"
+													}
+												}
+											],
+											"ebrains": {
+												"openminds/ParcellationEntity": "7d69982d-4dc1-436e-ab86-7496315ea965"
+											}
+										},
+										{
+											"@type": "siibra/atlases/region/v0.1",
+											"attributes": [
+												{
+													"@type": "siibra/attr/desc/name/v0.1",
+													"value": "SFS1"
+												}
+											],
+											"children": [
+												{
+													"@type": "siibra/atlases/region/v0.1",
+													"attributes": [
+														{
+															"@type": "siibra/attr/desc/name/v0.1",
+															"value": "SFS1 - left hemisphere"
+														}
+													]
+												},
+												{
+													"@type": "siibra/atlases/region/v0.1",
+													"attributes": [
+														{
+															"@type": "siibra/attr/desc/name/v0.1",
+															"value": "SFS1 - right hemisphere"
+														}
+													]
+												}
+											]
+										},
+										{
+											"@type": "siibra/atlases/region/v0.1",
+											"attributes": [
+												{
+													"@type": "siibra/attr/desc/name/v0.1",
+													"value": "SFS2"
+												}
+											],
+											"children": [
+												{
+													"@type": "siibra/atlases/region/v0.1",
+													"attributes": [
+														{
+															"@type": "siibra/attr/desc/name/v0.1",
+															"value": "SFS2 - left hemisphere"
+														}
+													]
+												},
+												{
+													"@type": "siibra/atlases/region/v0.1",
+													"attributes": [
+														{
+															"@type": "siibra/attr/desc/name/v0.1",
+															"value": "SFS2 - right hemisphere"
+														}
+													]
+												}
+											]
+										}
+									]
+								},
+								{
+									"@type": "siibra/atlases/region/v0.1",
+									"attributes": [
+										{
+											"@type": "siibra/attr/desc/name/v0.1",
+											"value": "mesial precentral gyrus"
+										}
+									],
+									"children": [
+										{
+											"@type": "siibra/atlases/region/v0.1",
+											"attributes": [
+												{
+													"@type": "siibra/attr/desc/name/v0.1",
+													"value": "Area 6mp (SMA, mesial SFG)"
+												}
+											],
+											"children": [
+												{
+													"@type": "siibra/atlases/region/v0.1",
+													"attributes": [
+														{
+															"@type": "siibra/attr/desc/name/v0.1",
+															"value": "Area 6mp (SMA, mesial SFG) - left hemisphere"
+														}
+													],
+													"ebrains": {
+														"minds/core/parcellationregion/v1.0.0": "def99e8e-ce8f-4a62-bd5d-739948c4b010"
+													}
+												},
+												{
+													"@type": "siibra/atlases/region/v0.1",
+													"attributes": [
+														{
+															"@type": "siibra/attr/desc/name/v0.1",
+															"value": "Area 6mp (SMA, mesial SFG) - right hemisphere"
+														}
+													],
+													"ebrains": {
+														"minds/core/parcellationregion/v1.0.0": "def99e8e-ce8f-4a62-bd5d-739948c4b010"
+													}
+												}
+											],
+											"ebrains": {
+												"openminds/ParcellationEntity": "6f1f7a43-1c5c-4e0e-9748-daf834aff4bf"
+											}
+										}
+									]
+								}
+							]
+						},
+						{
+							"@type": "siibra/atlases/region/v0.1",
+							"attributes": [
+								{
+									"@type": "siibra/attr/desc/name/v0.1",
+									"value": "temporal lobe"
+								}
+							],
+							"children": [
+								{
+									"@type": "siibra/atlases/region/v0.1",
+									"attributes": [
+										{
+											"@type": "siibra/attr/desc/name/v0.1",
+											"value": "superior temporal sulcus"
+										}
+									],
+									"children": [
+										{
+											"@type": "siibra/atlases/region/v0.1",
+											"attributes": [
+												{
+													"@type": "siibra/attr/desc/name/v0.1",
+													"value": "Area STS2 (STS)"
+												}
+											],
+											"children": [
+												{
+													"@type": "siibra/atlases/region/v0.1",
+													"attributes": [
+														{
+															"@type": "siibra/attr/desc/name/v0.1",
+															"value": "Area STS2 (STS) - left hemisphere"
+														}
+													],
+													"ebrains": {
+														"minds/core/parcellationregion/v1.0.0": "278fc30f-2e24-4046-856b-95dfaf561635"
+													}
+												},
+												{
+													"@type": "siibra/atlases/region/v0.1",
+													"attributes": [
+														{
+															"@type": "siibra/attr/desc/name/v0.1",
+															"value": "Area STS2 (STS) - right hemisphere"
+														}
+													],
+													"ebrains": {
+														"minds/core/parcellationregion/v1.0.0": "278fc30f-2e24-4046-856b-95dfaf561635"
+													}
+												}
+											],
+											"ebrains": {
+												"openminds/ParcellationEntity": "532e33ed-2878-46f0-8363-cf2b0632bb1c"
+											}
+										},
+										{
+											"@type": "siibra/atlases/region/v0.1",
+											"attributes": [
+												{
+													"@type": "siibra/attr/desc/name/v0.1",
+													"value": "Area STS1 (STS)"
+												}
+											],
+											"children": [
+												{
+													"@type": "siibra/atlases/region/v0.1",
+													"attributes": [
+														{
+															"@type": "siibra/attr/desc/name/v0.1",
+															"value": "Area STS1 (STS) - left hemisphere"
+														}
+													],
+													"ebrains": {
+														"minds/core/parcellationregion/v1.0.0": "68784b66-ff15-4b09-b28a-a2146c0f8907"
+													}
+												},
+												{
+													"@type": "siibra/atlases/region/v0.1",
+													"attributes": [
+														{
+															"@type": "siibra/attr/desc/name/v0.1",
+															"value": "Area STS1 (STS) - right hemisphere"
+														}
+													],
+													"ebrains": {
+														"minds/core/parcellationregion/v1.0.0": "68784b66-ff15-4b09-b28a-a2146c0f8907"
+													}
+												}
+											],
+											"ebrains": {
+												"openminds/ParcellationEntity": "d597f390-8c98-4dfb-acd6-ffb2393fee0f"
+											}
+										}
+									]
+								},
+								{
+									"@type": "siibra/atlases/region/v0.1",
+									"attributes": [
+										{
+											"@type": "siibra/attr/desc/name/v0.1",
+											"value": "superior temporal gyrus"
+										}
+									],
+									"children": [
+										{
+											"@type": "siibra/atlases/region/v0.1",
+											"attributes": [
+												{
+													"@type": "siibra/attr/desc/name/v0.1",
+													"value": "Area TE 3 (STG)"
+												}
+											],
+											"children": [
+												{
+													"@type": "siibra/atlases/region/v0.1",
+													"attributes": [
+														{
+															"@type": "siibra/attr/desc/name/v0.1",
+															"value": "Area TE 3 (STG) - left hemisphere"
+														}
+													],
+													"ebrains": {
+														"minds/core/parcellationregion/v1.0.0": "7e1a3291-efdc-4ca6-a3d0-6c496c34639f"
+													}
+												},
+												{
+													"@type": "siibra/atlases/region/v0.1",
+													"attributes": [
+														{
+															"@type": "siibra/attr/desc/name/v0.1",
+															"value": "Area TE 3 (STG) - right hemisphere"
+														}
+													],
+													"ebrains": {
+														"minds/core/parcellationregion/v1.0.0": "7e1a3291-efdc-4ca6-a3d0-6c496c34639f"
+													}
+												}
+											],
+											"ebrains": {
+												"openminds/ParcellationEntity": "8fab6ff0-520a-4aa9-8b87-9fdae0834e1b"
+											}
+										}
+									]
+								},
+								{
+									"@type": "siibra/atlases/region/v0.1",
+									"attributes": [
+										{
+											"@type": "siibra/attr/desc/name/v0.1",
+											"value": "Heschl's gyrus"
+										}
+									],
+									"children": [
+										{
+											"@type": "siibra/atlases/region/v0.1",
+											"attributes": [
+												{
+													"@type": "siibra/attr/desc/name/v0.1",
+													"value": "Area TE 1.2 (HESCHL)"
+												}
+											],
+											"children": [
+												{
+													"@type": "siibra/atlases/region/v0.1",
+													"attributes": [
+														{
+															"@type": "siibra/attr/desc/name/v0.1",
+															"value": "Area TE 1.2 (HESCHL) - left hemisphere"
+														}
+													],
+													"ebrains": {
+														"minds/core/parcellationregion/v1.0.0": "677cd48c-70fa-4bbd-9f0a-ffdc7744bc0f"
+													}
+												},
+												{
+													"@type": "siibra/atlases/region/v0.1",
+													"attributes": [
+														{
+															"@type": "siibra/attr/desc/name/v0.1",
+															"value": "Area TE 1.2 (HESCHL) - right hemisphere"
+														}
+													],
+													"ebrains": {
+														"minds/core/parcellationregion/v1.0.0": "677cd48c-70fa-4bbd-9f0a-ffdc7744bc0f"
+													}
+												}
+											],
+											"ebrains": {
+												"openminds/ParcellationEntity": "513c4a59-7fa3-4cd9-88f9-d6e5ec92170f"
+											}
+										},
+										{
+											"@type": "siibra/atlases/region/v0.1",
+											"attributes": [
+												{
+													"@type": "siibra/attr/desc/name/v0.1",
+													"value": "Area TE 1.1 (HESCHL)"
+												}
+											],
+											"children": [
+												{
+													"@type": "siibra/atlases/region/v0.1",
+													"attributes": [
+														{
+															"@type": "siibra/attr/desc/name/v0.1",
+															"value": "Area TE 1.1 (HESCHL) - left hemisphere"
+														}
+													],
+													"ebrains": {
+														"minds/core/parcellationregion/v1.0.0": "e2969911-77eb-4b21-af70-216cab5285b1"
+													}
+												},
+												{
+													"@type": "siibra/atlases/region/v0.1",
+													"attributes": [
+														{
+															"@type": "siibra/attr/desc/name/v0.1",
+															"value": "Area TE 1.1 (HESCHL) - right hemisphere"
+														}
+													],
+													"ebrains": {
+														"minds/core/parcellationregion/v1.0.0": "e2969911-77eb-4b21-af70-216cab5285b1"
+													}
+												}
+											],
+											"ebrains": {
+												"openminds/ParcellationEntity": "2c71ce94-5230-4f6a-ad35-0161b37db008"
+											}
+										},
+										{
+											"@type": "siibra/atlases/region/v0.1",
+											"attributes": [
+												{
+													"@type": "siibra/attr/desc/name/v0.1",
+													"value": "Area TE 1.0 (HESCHL)"
+												}
+											],
+											"children": [
+												{
+													"@type": "siibra/atlases/region/v0.1",
+													"attributes": [
+														{
+															"@type": "siibra/attr/desc/name/v0.1",
+															"value": "Area TE 1.0 (HESCHL) - left hemisphere"
+														}
+													],
+													"ebrains": {
+														"minds/core/parcellationregion/v1.0.0": "13e21153-2ba8-4212-b172-8894f1012225"
+													}
+												},
+												{
+													"@type": "siibra/atlases/region/v0.1",
+													"attributes": [
+														{
+															"@type": "siibra/attr/desc/name/v0.1",
+															"value": "Area TE 1.0 (HESCHL) - right hemisphere"
+														}
+													],
+													"ebrains": {
+														"minds/core/parcellationregion/v1.0.0": "13e21153-2ba8-4212-b172-8894f1012225"
+													}
+												}
+											],
+											"ebrains": {
+												"openminds/ParcellationEntity": "1fcabcfd-b3e4-4b66-9366-1182997131c9"
+											}
+										}
+									]
+								}
+							]
+						},
+						{
+							"@type": "siibra/atlases/region/v0.1",
+							"attributes": [
+								{
+									"@type": "siibra/attr/desc/name/v0.1",
+									"value": "limbic lobe"
+								}
+							],
+							"children": [
+								{
+									"@type": "siibra/atlases/region/v0.1",
+									"attributes": [
+										{
+											"@type": "siibra/attr/desc/name/v0.1",
+											"value": "hippocampal formation"
+										}
+									],
+									"children": [
+										{
+											"@type": "siibra/atlases/region/v0.1",
+											"attributes": [
+												{
+													"@type": "siibra/attr/desc/name/v0.1",
+													"value": "Entorhinal Cortex"
+												}
+											],
+											"children": [
+												{
+													"@type": "siibra/atlases/region/v0.1",
+													"attributes": [
+														{
+															"@type": "siibra/attr/desc/name/v0.1",
+															"value": "Entorhinal Cortex - left hemisphere"
+														}
+													],
+													"ebrains": {
+														"minds/core/parcellationregion/v1.0.0": "030827d4-e0d1-4406-b71f-3f58dc2f9cca"
+													}
+												},
+												{
+													"@type": "siibra/atlases/region/v0.1",
+													"attributes": [
+														{
+															"@type": "siibra/attr/desc/name/v0.1",
+															"value": "Entorhinal Cortex - right hemisphere"
+														}
+													],
+													"ebrains": {
+														"minds/core/parcellationregion/v1.0.0": "030827d4-e0d1-4406-b71f-3f58dc2f9cca"
+													}
+												}
+											],
+											"ebrains": {
+												"openminds/ParcellationEntity": "33f96661-6c95-4243-82fd-56df5d11048b"
+											}
+										}
+									]
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"@type": "siibra/atlases/region/v0.1",
+			"attributes": [
+				{
+					"@type": "siibra/attr/desc/name/v0.1",
+					"value": "diencephalon"
+				}
+			],
+			"children": [
+				{
+					"@type": "siibra/atlases/region/v0.1",
+					"attributes": [
+						{
+							"@type": "siibra/attr/desc/name/v0.1",
+							"value": "thalamus"
+						}
+					],
+					"children": [
+						{
+							"name": "",
+							"children": [
+								{
+									"@type": "siibra/atlases/region/v0.1",
+									"attributes": [
+										{
+											"@type": "siibra/attr/desc/name/v0.1",
+											"value": "medial geniculate body"
+										}
+									],
+									"children": [
+										{
+											"@type": "siibra/atlases/region/v0.1",
+											"attributes": [
+												{
+													"@type": "siibra/attr/desc/name/v0.1",
+													"value": "CGM (Metathalamus)"
+												}
+											],
+											"children": [
+												{
+													"@type": "siibra/atlases/region/v0.1",
+													"attributes": [
+														{
+															"@type": "siibra/attr/desc/name/v0.1",
+															"value": "CGM (Metathalamus) - left hemisphere"
+														}
+													],
+													"children": [
+														{
+															"@type": "siibra/atlases/region/v0.1",
+															"attributes": [
+																{
+																	"@type": "siibra/attr/desc/name/v0.1",
+																	"value": "MGBd (Metathalamus) - left hemisphere"
+																}
+															]
+														},
+														{
+															"@type": "siibra/atlases/region/v0.1",
+															"attributes": [
+																{
+																	"@type": "siibra/attr/desc/name/v0.1",
+																	"value": "MGBm (Metathalamus) - left hemisphere"
+																}
+															]
+														},
+														{
+															"@type": "siibra/atlases/region/v0.1",
+															"attributes": [
+																{
+																	"@type": "siibra/attr/desc/name/v0.1",
+																	"value": "MGBv (Metathalamus) - left hemisphere"
+																}
+															]
+														}
+													]
+												},
+												{
+													"@type": "siibra/atlases/region/v0.1",
+													"attributes": [
+														{
+															"@type": "siibra/attr/desc/name/v0.1",
+															"value": "CGM (Metathalamus) - right hemisphere"
+														}
+													],
+													"children": [
+														{
+															"@type": "siibra/atlases/region/v0.1",
+															"attributes": [
+																{
+																	"@type": "siibra/attr/desc/name/v0.1",
+																	"value": "MGBd (Metathalamus) - right hemisphere"
+																}
+															]
+														},
+														{
+															"@type": "siibra/atlases/region/v0.1",
+															"attributes": [
+																{
+																	"@type": "siibra/attr/desc/name/v0.1",
+																	"value": "MGBm (Metathalamus) - right hemisphere"
+																}
+															]
+														},
+														{
+															"@type": "siibra/atlases/region/v0.1",
+															"attributes": [
+																{
+																	"@type": "siibra/attr/desc/name/v0.1",
+																	"value": "MGBv (Metathalamus) - right hemisphere"
+																}
+															]
+														}
+													]
+												}
+											],
+											"ebrains": {
+												"openminds/ParcellationEntity": "ed4ed9de-b0a4-4469-aea1-9b6fb56bf509"
+											}
+										}
+									]
+								},
+								{
+									"@type": "siibra/atlases/region/v0.1",
+									"attributes": [
+										{
+											"@type": "siibra/attr/desc/name/v0.1",
+											"value": "lateral geniculate body"
+										}
+									],
+									"children": [
+										{
+											"@type": "siibra/atlases/region/v0.1",
+											"attributes": [
+												{
+													"@type": "siibra/attr/desc/name/v0.1",
+													"value": "CGL (Metathalamus)"
+												}
+											],
+											"children": [
+												{
+													"@type": "siibra/atlases/region/v0.1",
+													"attributes": [
+														{
+															"@type": "siibra/attr/desc/name/v0.1",
+															"value": "CGL (Metathalamus) - left hemisphere"
+														}
+													],
+													"children": [
+														{
+															"@type": "siibra/atlases/region/v0.1",
+															"attributes": [
+																{
+																	"@type": "siibra/attr/desc/name/v0.1",
+																	"value": "CGL.lam1 (Metathalamus) - left hemisphere"
+																}
+															]
+														},
+														{
+															"@type": "siibra/atlases/region/v0.1",
+															"attributes": [
+																{
+																	"@type": "siibra/attr/desc/name/v0.1",
+																	"value": "CGL.lam2 (Metathalamus) - left hemisphere"
+																}
+															]
+														},
+														{
+															"@type": "siibra/atlases/region/v0.1",
+															"attributes": [
+																{
+																	"@type": "siibra/attr/desc/name/v0.1",
+																	"value": "CGL.lam3 (Metathalamus) - left hemisphere"
+																}
+															]
+														},
+														{
+															"@type": "siibra/atlases/region/v0.1",
+															"attributes": [
+																{
+																	"@type": "siibra/attr/desc/name/v0.1",
+																	"value": "CGL.lam4 (Metathalamus) - left hemisphere"
+																}
+															]
+														},
+														{
+															"@type": "siibra/atlases/region/v0.1",
+															"attributes": [
+																{
+																	"@type": "siibra/attr/desc/name/v0.1",
+																	"value": "CGL.lam5 (Metathalamus) - left hemisphere"
+																}
+															]
+														},
+														{
+															"@type": "siibra/atlases/region/v0.1",
+															"attributes": [
+																{
+																	"@type": "siibra/attr/desc/name/v0.1",
+																	"value": "CGL.lam6 (Metathalamus) - left hemisphere"
+																}
+															]
+														}
+													]
+												},
+												{
+													"@type": "siibra/atlases/region/v0.1",
+													"attributes": [
+														{
+															"@type": "siibra/attr/desc/name/v0.1",
+															"value": "CGL (Metathalamus) - right hemisphere"
+														}
+													],
+													"children": [
+														{
+															"@type": "siibra/atlases/region/v0.1",
+															"attributes": [
+																{
+																	"@type": "siibra/attr/desc/name/v0.1",
+																	"value": "CGL.lam1 (Metathalamus) - right hemisphere"
+																}
+															]
+														},
+														{
+															"@type": "siibra/atlases/region/v0.1",
+															"attributes": [
+																{
+																	"@type": "siibra/attr/desc/name/v0.1",
+																	"value": "CGL.lam2 (Metathalamus) - right hemisphere"
+																}
+															]
+														},
+														{
+															"@type": "siibra/atlases/region/v0.1",
+															"attributes": [
+																{
+																	"@type": "siibra/attr/desc/name/v0.1",
+																	"value": "CGL.lam3 (Metathalamus) - right hemisphere"
+																}
+															]
+														},
+														{
+															"@type": "siibra/atlases/region/v0.1",
+															"attributes": [
+																{
+																	"@type": "siibra/attr/desc/name/v0.1",
+																	"value": "CGL.lam4 (Metathalamus) - right hemisphere"
+																}
+															]
+														},
+														{
+															"@type": "siibra/atlases/region/v0.1",
+															"attributes": [
+																{
+																	"@type": "siibra/attr/desc/name/v0.1",
+																	"value": "CGL.lam5 (Metathalamus) - right hemisphere"
+																}
+															]
+														},
+														{
+															"@type": "siibra/atlases/region/v0.1",
+															"attributes": [
+																{
+																	"@type": "siibra/attr/desc/name/v0.1",
+																	"value": "CGL.lam6 (Metathalamus) - right hemisphere"
+																}
+															]
+														}
+													]
+												}
+											],
+											"ebrains": {
+												"openminds/ParcellationEntity": "90012378-6b9c-4a9d-a972-45ba7090dc40"
+											}
+										}
+									]
+								}
+							]
+						}
+					]
+				}
+			]
+		}
+	]
+}
