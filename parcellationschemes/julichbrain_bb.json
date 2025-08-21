@@ -2147,7 +2147,12 @@
 					],
 					"children": [
 						{
-							"name": "",
+							"attributes": [
+								{
+									"@type": "siibra/attr/desc/name/v0.1",
+									"value": ""
+								}
+							],
 							"children": [
 								{
 									"@type": "siibra/atlases/region/v0.1",
