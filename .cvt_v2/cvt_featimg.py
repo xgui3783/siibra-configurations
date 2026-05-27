@@ -57,6 +57,7 @@ def process_ebrains(spec: dict[str, str]):
             "97c070c6-8e1f-4ee8-9d28-18c7945921dd",  # homo sapien
             "ab532423-1fd7-4255-8c6f-f99dc6df814f",  # Rattus norvegicus
             "627bac2f-2b4c-4f2d-ae4e-9373a7f430f2",  # marmoset
+            "0b6df2b3-5297-40cf-adde-9443d3d8214a", # mebrains
         }
     spec = {k: v for k, v in spec.items() if not k.startswith("minds/")}
 

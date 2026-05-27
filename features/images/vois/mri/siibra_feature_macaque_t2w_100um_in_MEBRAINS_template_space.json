@@ -1,0 +1,51 @@
+{
+  "schema": "siibra/feature/v0.1",
+  "id": "54e50e35-da92-4b7c-9258-51140b533a17--f13b39e6a395c52edb1c14705e6c3d0e",
+  "name": "100micron T2-weighted MRI of a macaque brain",
+  "attributes": [
+    {
+      "schema": "siibra/attr/desc/resolvable/v0.1",
+      "spec": {
+        "ebrains": {
+          "openminds/Species": "0b6df2b3-5297-40cf-adde-9443d3d8214a",
+          "openminds/DatasetVersion": "54e50e35-da92-4b7c-9258-51140b533a17"
+        }
+      }
+    },
+    {
+      "schema": "siibra/attr/desc/doi/v0.1",
+      "value": "https://doi.org/10.25493/S5AC-HGG"
+    },
+    {
+      "schema": "siibra/attr/desc/resolvable/v0.1",
+      "spec": {
+        "siibra/space/spec/v0.1": {
+          "id": "minds/core/referencespace/v1.0.0/MEBRAINS"
+        }
+      }
+    },
+    {
+      "schema": "siibra/attr/desc/modality/v0.1",
+      "value": "T2 weighted MRI",
+      "category": "macrostructural"
+    },
+    {
+      "schema": "siibra/attr/desc/doi/v0.1",
+      "value": "https://doi.org/10.1111/joa.14167"
+    },
+    {
+      "schema": "siibra/attr/data/v0.1",
+      "origin": "https://neuroglancer.humanbrainproject.eu/precomputed/Hi-resMacaqueNeuroSpin/macaque_t2w_100um",
+      "steps": [
+        {
+          "key": "neuroglancer-precomputed"
+        }
+      ],
+      "list_labels": [
+        {
+          "https://openminds.om-i.org/types/ContentType": "https://openminds.om-i.org/instances/contentTypes/application_vnd.ebrains.image-service.neuroglancer.precomputed"
+        }
+      ]
+    }
+  ]
+}
